@@ -1,0 +1,6 @@
+{
+  "name": "SkillPilot AI",
+  "description": "AI-powered personalized study planning and peer-to-peer student skill exchange platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
